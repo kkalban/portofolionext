@@ -1,0 +1,12 @@
+.hero {
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.profileImage {
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 0 auto 1rem;
+  width: 150px;
+  height: 150px;
+}
